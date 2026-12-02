@@ -1,0 +1,488 @@
+ATOM      1 CA   MET B   1      97.749  87.204  87.888  1.00  0.00           O  
+ATOM      2 CA   MET B   2      97.527  87.283  88.016  1.00  0.00           O  
+ATOM      3 CA   MET B   3      97.467  87.283  87.755  1.00  0.00           O  
+ATOM      4 CA   MET B   4      97.646  87.199  87.708  1.00  0.00           O  
+ATOM      5 CA   MET B   5      97.497  87.407  87.789  1.00  0.00           O  
+ATOM      6 CA   MET B   6      97.527  87.665  87.859  1.00  0.00           O  
+ATOM      7 CA   MET B   7      97.704  87.509  87.731  1.00  0.00           O  
+ATOM      8 CA   MET B   8      97.542  87.697  87.629  1.00  0.00           O  
+ATOM      9 CA   MET B   9      97.774  87.817  87.569  1.00  0.00           O  
+ATOM     10 CA   MET B  10      97.927  87.989  87.431  1.00  0.00           O  
+ATOM     11 CA   MET B  11      98.105  87.985  87.632  1.00  0.00           O  
+ATOM     12 CA   MET B  12      98.292  87.957  87.822  1.00  0.00           O  
+ATOM     13 CA   MET B  13      98.072  88.107  87.852  1.00  0.00           O  
+ATOM     14 CA   MET B  14      97.809  88.071  87.813  1.00  0.00           O  
+ATOM     15 CA   MET B  15      97.650  88.155  88.013  1.00  0.00           O  
+ATOM     16 CA   MET B  16      97.452  88.324  88.078  1.00  0.00           O  
+ATOM     17 CA   MET B  17      97.365  88.086  88.169  1.00  0.00           O  
+ATOM     18 CA   MET B  18      97.476  88.025  88.405  1.00  0.00           O  
+ATOM     19 CA   MET B  19      97.552  88.266  88.496  1.00  0.00           O  
+ATOM     20 CA   MET B  20      97.419  88.493  88.548  1.00  0.00           O  
+ATOM     21 CA   MET B  21      97.330  88.242  88.513  1.00  0.00           O  
+ATOM     22 CA   MET B  22      97.393  88.086  88.632  1.00  0.00           O  
+ATOM     23 CA   MET B  23      97.444  88.327  88.526  1.00  0.00           O  
+ATOM     24 CA   MET B  24      97.629  88.468  88.391  1.00  0.00           O  
+ATOM     25 CA   MET B  25      97.794  88.620  88.539  1.00  0.00           O  
+ATOM     26 CA   MET B  26      97.992  88.800  88.553  1.00  0.00           O  
+ATOM     27 CA   MET B  27      97.872  88.871  88.324  1.00  0.00           O  
+ATOM     28 CA   MET B  28      97.714  88.689  88.223  1.00  0.00           O  
+ATOM     29 CA   MET B  29      97.818  88.914  88.327  1.00  0.00           O  
+ATOM     30 CA   MET B  30      97.942  88.883  88.362  1.00  0.00           O  
+ATOM     31 CA   MET B  31      97.897  88.677  88.195  1.00  0.00           O  
+ATOM     32 CA   MET B  32      97.734  88.591  88.000  1.00  0.00           O  
+ATOM     33 CA   MET B  33      97.520  88.719  87.900  1.00  0.00           O  
+ATOM     34 CA   MET B  34      97.692  88.558  87.774  1.00  0.00           O  
+ATOM     35 CA   MET B  35      97.814  88.331  87.701  1.00  0.00           O  
+ATOM     36 CA   MET B  36      97.764  88.070  87.662  1.00  0.00           O  
+ATOM     37 CA   MET B  37      97.858  87.837  87.757  1.00  0.00           O  
+ATOM     38 CA   MET B  38      97.780  87.618  87.891  1.00  0.00           O  
+ATOM     39 CA   MET B  39      97.790  87.606  87.623  1.00  0.00           O  
+ATOM     40 CA   MET B  40      97.678  87.385  87.712  1.00  0.00           O  
+ATOM     41 CA   MET B  41      97.472  87.556  87.709  1.00  0.00           O  
+ATOM     42 CA   MET B  42      97.361  87.790  87.778  1.00  0.00           O  
+ATOM     43 CA   MET B  43      97.280  87.540  87.724  1.00  0.00           O  
+ATOM     44 CA   MET B  44      97.158  87.564  87.486  1.00  0.00           O  
+ATOM     45 CA   MET B  45      97.043  87.790  87.400  1.00  0.00           O  
+ATOM     46 CA   MET B  46      96.945  88.040  87.408  1.00  0.00           O  
+ATOM     47 CA   MET B  47      96.823  88.208  87.237  1.00  0.00           O  
+ATOM     48 CA   MET B  48      96.620  88.384  87.227  1.00  0.00           O  
+ATOM     49 CA   MET B  49      96.682  88.360  87.488  1.00  0.00           O  
+ATOM     50 CA   MET B  50      96.786  88.337  87.734  1.00  0.00           O  
+ATOM     51 CA   MET B  51      96.886  88.582  87.695  1.00  0.00           O  
+ATOM     52 CA   MET B  52      96.654  88.469  87.624  1.00  0.00           O  
+ATOM     53 CA   MET B  53      96.841  88.484  87.816  1.00  0.00           O  
+ATOM     54 CA   MET B  54      97.024  88.594  87.978  1.00  0.00           O  
+ATOM     55 CA   MET B  55      97.209  88.434  87.869  1.00  0.00           O  
+ATOM     56 CA   MET B  56      97.369  88.390  87.658  1.00  0.00           O  
+ATOM     57 CA   MET B  57      97.456  88.638  87.602  1.00  0.00           O  
+ATOM     58 CA   MET B  58      97.694  88.572  87.541  1.00  0.00           O  
+ATOM     59 CA   MET B  59      97.599  88.352  87.418  1.00  0.00           O  
+ATOM     60 CA   MET B  60      97.644  88.120  87.292  1.00  0.00           O  
+ATOM     61 CA   MET B  61      97.550  88.371  87.298  1.00  0.00           O  
+ATOM     62 CA   MET B  62      97.291  88.442  87.282  1.00  0.00           O  
+ATOM     63 CA   MET B  63      97.282  88.525  87.027  1.00  0.00           O  
+ATOM     64 CA   MET B  64      97.192  88.771  86.969  1.00  0.00           O  
+ATOM     65 CA   MET B  65      97.303  88.954  86.807  1.00  0.00           O  
+ATOM     66 CA   MET B  66      97.552  88.985  86.712  1.00  0.00           O  
+ATOM     67 CA   MET B  67      97.711  89.114  86.539  1.00  0.00           O  
+ATOM     68 CA   MET B  68      97.784  89.328  86.683  1.00  0.00           O  
+ATOM     69 CA   MET B  69      97.912  89.093  86.705  1.00  0.00           O  
+ATOM     70 CA   MET B  70      97.933  88.912  86.509  1.00  0.00           O  
+ATOM     71 CA   MET B  71      98.163  88.814  86.607  1.00  0.00           O  
+ATOM     72 CA   MET B  72      98.257  88.567  86.558  1.00  0.00           O  
+ATOM     73 CA   MET B  73      98.140  88.603  86.797  1.00  0.00           O  
+ATOM     74 CA   MET B  74      97.955  88.462  86.877  1.00  0.00           O  
+ATOM     75 CA   MET B  75      98.100  88.335  86.691  1.00  0.00           O  
+ATOM     76 CA   MET B  76      98.320  88.376  86.839  1.00  0.00           O  
+ATOM     77 CA   MET B  77      98.316  88.426  87.103  1.00  0.00           O  
+ATOM     78 CA   MET B  78      98.296  88.540  87.345  1.00  0.00           O  
+ATOM     79 CA   MET B  79      98.148  88.585  87.564  1.00  0.00           O  
+ATOM     80 CA   MET B  80      98.045  88.571  87.811  1.00  0.00           O  
+ATOM     81 CA   MET B  81      98.194  88.791  87.849  1.00  0.00           O  
+ATOM     82 CA   MET B  82      98.331  88.742  88.074  1.00  0.00           O  
+ATOM     83 CA   MET B  83      98.102  88.684  88.201  1.00  0.00           O  
+ATOM     84 CA   MET B  84      97.836  88.666  88.236  1.00  0.00           O  
+ATOM     85 CA   MET B  85      97.642  88.513  88.129  1.00  0.00           O  
+ATOM     86 CA   MET B  86      97.641  88.412  88.361  1.00  0.00           O  
+ATOM     87 CA   MET B  87      97.534  88.636  88.257  1.00  0.00           O  
+ATOM     88 CA   MET B  88      97.285  88.545  88.216  1.00  0.00           O  
+ATOM     89 CA   MET B  89      97.186  88.458  87.982  1.00  0.00           O  
+ATOM     90 CA   MET B  90      97.077  88.625  87.802  1.00  0.00           O  
+ATOM     91 CA   MET B  91      97.277  88.537  87.646  1.00  0.00           O  
+ATOM     92 CA   MET B  92      97.531  88.546  87.559  1.00  0.00           O  
+ATOM     93 CA   MET B  93      97.659  88.658  87.766  1.00  0.00           O  
+ATOM     94 CA   MET B  94      97.852  88.478  87.720  1.00  0.00           O  
+ATOM     95 CA   MET B  95      97.983  88.633  87.545  1.00  0.00           O  
+ATOM     96 CA   MET B  96      97.895  88.876  87.616  1.00  0.00           O  
+ATOM     97 CA   MET B  97      98.021  88.661  87.716  1.00  0.00           O  
+ATOM     98 CA   MET B  98      98.019  88.427  87.585  1.00  0.00           O  
+ATOM     99 CA   MET B  99      98.056  88.225  87.757  1.00  0.00           O  
+ATOM    100 CA   MET B 100      98.293  88.167  87.870  1.00  0.00           O  
+ATOM    101 CA   MET B 101      98.134  88.086  88.071  1.00  0.00           O  
+ATOM    102 CA   MET B 102      97.935  88.045  88.247  1.00  0.00           O  
+ATOM    103 CA   MET B 103      98.118  87.876  88.347  1.00  0.00           O  
+ATOM    104 CA   MET B 104      98.089  87.801  88.603  1.00  0.00           O  
+ATOM    105 CA   MET B 105      98.083  88.068  88.630  1.00  0.00           O  
+ATOM    106 CA   MET B 106      98.100  88.036  88.817  1.00  0.00           O  
+ATOM    107 CA   MET B 107      97.905  88.152  88.673  1.00  0.00           O  
+ATOM    108 CA   MET B 108      97.939  88.234  88.702  1.00  0.00           O  
+ATOM    109 CA   MET B 109      98.166  88.094  88.674  1.00  0.00           O  
+ATOM    110 CA   MET B 110      98.163  87.831  88.623  1.00  0.00           O  
+ATOM    111 CA   MET B 111      98.318  87.995  88.479  1.00  0.00           O  
+ATOM    112 CA   MET B 112      98.313  88.098  88.336  1.00  0.00           O  
+ATOM    113 CA   MET B 113      98.396  87.857  88.419  1.00  0.00           O  
+ATOM    114 CA   MET B 114      98.441  87.652  88.586  1.00  0.00           O  
+ATOM    115 CA   MET B 115      98.497  87.645  88.324  1.00  0.00           O  
+ATOM    116 CA   MET B 116      98.577  87.812  88.130  1.00  0.00           O  
+ATOM    117 CA   MET B 117      98.420  87.818  87.912  1.00  0.00           O  
+ATOM    118 CA   MET B 118      98.283  87.774  87.685  1.00  0.00           O  
+ATOM    119 CA   MET B 119      98.458  87.825  87.488  1.00  0.00           O  
+ATOM    120 CA   MET B 120      98.522  87.814  87.228  1.00  0.00           O  
+ATOM    121 CA   MET B 121      98.573  87.579  87.349  1.00  0.00           O  
+ATOM    122 CA   MET B 122      98.751  87.387  87.291  1.00  0.00           O  
+ATOM    123 CA   MET B 123      98.598  87.600  87.233  1.00  0.00           O  
+ATOM    124 CA   MET B 124      98.846  87.588  87.336  1.00  0.00           O  
+ATOM    125 CA   MET B 125      98.986  87.618  87.563  1.00  0.00           O  
+ATOM    126 CA   MET B 126      99.006  87.692  87.820  1.00  0.00           O  
+ATOM    127 CA   MET B 127      99.140  87.733  88.049  1.00  0.00           O  
+ATOM    128 CA   MET B 128      99.284  87.680  88.269  1.00  0.00           O  
+ATOM    129 CA   MET B 129      99.226  87.421  88.226  1.00  0.00           O  
+ATOM    130 CA   MET B 130      98.997  87.417  88.365  1.00  0.00           O  
+ATOM    131 CA   MET B 131      98.730  87.405  88.345  1.00  0.00           O  
+ATOM    132 CA   MET B 132      98.504  87.276  88.277  1.00  0.00           O  
+ATOM    133 CA   MET B 133      98.592  87.036  88.360  1.00  0.00           O  
+ATOM    134 CA   MET B 134      98.583  87.228  88.277  1.00  0.00           O  
+ATOM    135 CA   MET B 135      98.608  87.175  88.127  1.00  0.00           O  
+ATOM    136 CA   MET B 136      98.626  87.099  88.384  1.00  0.00           O  
+ATOM    137 CA   MET B 137      98.556  86.974  88.158  1.00  0.00           O  
+ATOM    138 CA   MET B 138      98.802  87.077  88.134  1.00  0.00           O  
+ATOM    139 CA   MET B 139      98.724  87.333  88.151  1.00  0.00           O  
+ATOM    140 CA   MET B 140      98.564  87.548  88.133  1.00  0.00           O  
+ATOM    141 CA   MET B 141      98.563  87.672  87.895  1.00  0.00           O  
+ATOM    142 CA   MET B 142      98.394  87.801  87.731  1.00  0.00           O  
+ATOM    143 CA   MET B 143      98.356  87.916  87.492  1.00  0.00           O  
+ATOM    144 CA   MET B 144      98.310  88.132  87.339  1.00  0.00           O  
+ATOM    145 CA   MET B 145      98.218  88.383  87.312  1.00  0.00           O  
+ATOM    146 CA   MET B 146      98.039  88.502  87.472  1.00  0.00           O  
+ATOM    147 CA   MET B 147      98.136  88.649  87.674  1.00  0.00           O  
+ATOM    148 CA   MET B 148      98.219  88.494  87.876  1.00  0.00           O  
+ATOM    149 CA   MET B 149      98.256  88.257  87.755  1.00  0.00           O  
+ATOM    150 CA   MET B 150      98.260  88.069  87.564  1.00  0.00           O  
+ATOM    151 CA   MET B 151      98.384  87.832  87.536  1.00  0.00           O  
+ATOM    152 CA   MET B 152      98.562  87.632  87.555  1.00  0.00           O  
+ATOM    153 CA   MET B 153      98.794  87.686  87.678  1.00  0.00           O  
+ATOM    154 CA   MET B 154      98.922  87.901  87.775  1.00  0.00           O  
+ATOM    155 CA   MET B 155      99.029  87.673  87.683  1.00  0.00           O  
+ATOM    156 CA   MET B 156      99.088  87.440  87.611  1.00  0.00           O  
+ATOM    157 CA   MET B 157      98.962  87.446  87.848  1.00  0.00           O  
+ATOM    158 CA   MET B 158      98.855  87.542  87.661  1.00  0.00           O  
+ATOM    159 CA   MET B 159      98.938  87.575  87.914  1.00  0.00           O  
+ATOM    160 CA   MET B 160      99.031  87.448  88.131  1.00  0.00           O  
+ATOM    161 CA   MET B 161      99.056  87.579  87.898  1.00  0.00           O  
+ATOM    162 CA   MET B 162      98.976  87.323  87.896  1.00  0.00           O  
+ATOM    163 CA   MET B 163      99.139  87.203  88.073  1.00  0.00           O  
+ATOM    164 CA   MET B 164      99.014  87.282  87.848  1.00  0.00           O  
+ATOM    165 CA   MET B 165      98.760  87.294  87.762  1.00  0.00           O  
+ATOM    166 CA   MET B 166      98.563  87.433  87.879  1.00  0.00           O  
+ATOM    167 CA   MET B 167      98.384  87.606  87.981  1.00  0.00           O  
+ATOM    168 CA   MET B 168      98.245  87.700  88.190  1.00  0.00           O  
+ATOM    169 CA   MET B 169      98.458  87.780  88.332  1.00  0.00           O  
+ATOM    170 CA   MET B 170      98.634  87.763  88.534  1.00  0.00           O  
+ATOM    171 CA   MET B 171      98.546  88.007  88.603  1.00  0.00           O  
+ATOM    172 CA   MET B 172      98.412  88.209  88.489  1.00  0.00           O  
+ATOM    173 CA   MET B 173      98.267  88.289  88.701  1.00  0.00           O  
+ATOM    174 CA   MET B 174      98.338  88.532  88.790  1.00  0.00           O  
+ATOM    175 CA   MET B 175      98.477  88.343  88.921  1.00  0.00           O  
+ATOM    176 CA   MET B 176      98.474  88.298  88.808  1.00  0.00           O  
+ATOM    177 CA   MET B 177      98.723  88.363  88.886  1.00  0.00           O  
+ATOM    178 CA   MET B 178      98.728  88.146  89.045  1.00  0.00           O  
+ATOM    179 CA   MET B 179      98.922  88.003  88.926  1.00  0.00           O  
+ATOM    180 CA   MET B 180      99.123  88.118  89.062  1.00  0.00           O  
+ATOM    181 CA   MET B 181      99.259  87.889  89.099  1.00  0.00           O  
+ATOM    182 CA   MET B 182      99.133  87.827  88.871  1.00  0.00           O  
+ATOM    183 CA   MET B 183      99.163  87.890  88.612  1.00  0.00           O  
+ATOM    184 CA   MET B 184      99.268  87.914  88.366  1.00  0.00           O  
+ATOM    185 CA   MET B 185      99.153  87.986  88.134  1.00  0.00           O  
+ATOM    186 CA   MET B 186      98.972  88.058  87.949  1.00  0.00           O  
+ATOM    187 CA   MET B 187      99.144  88.253  87.883  1.00  0.00           O  
+ATOM    188 CA   MET B 188      99.200  88.504  87.960  1.00  0.00           O  
+ATOM    189 CA   MET B 189      99.204  88.468  88.226  1.00  0.00           O  
+ATOM    190 CA   MET B 190      99.404  88.331  88.342  1.00  0.00           O  
+ATOM    191 CA   MET B 191      99.506  88.380  88.099  1.00  0.00           O  
+ATOM    192 CA   MET B 192      99.432  88.429  88.352  1.00  0.00           O  
+ATOM    193 CA   MET B 193      99.476  88.264  88.146  1.00  0.00           O  
+ATOM    194 CA   MET B 194      99.476  88.198  87.886  1.00  0.00           O  
+ATOM    195 CA   MET B 195      99.338  88.348  87.712  1.00  0.00           O  
+ATOM    196 CA   MET B 196      99.196  88.553  87.613  1.00  0.00           O  
+ATOM    197 CA   MET B 197      99.007  88.494  87.431  1.00  0.00           O  
+ATOM    198 CA   MET B 198      99.070  88.514  87.171  1.00  0.00           O  
+ATOM    199 CA   MET B 199      99.041  88.303  87.334  1.00  0.00           O  
+ATOM    200 CA   MET B 200      98.829  88.143  87.293  1.00  0.00           O  
+ATOM    201 CA   MET B 201      98.639  88.310  87.384  1.00  0.00           O  
+ATOM    202 CA   MET B 202      98.616  88.377  87.643  1.00  0.00           O  
+ATOM    203 CA   MET B 203      98.376  88.375  87.523  1.00  0.00           O  
+ATOM    204 CA   MET B 204      98.442  88.471  87.350  1.00  0.00           O  
+ATOM    205 CA   MET B 205      98.407  88.306  87.558  1.00  0.00           O  
+ATOM    206 CA   MET B 206      98.328  88.139  87.753  1.00  0.00           O  
+ATOM    207 CA   MET B 207      98.464  88.102  87.524  1.00  0.00           O  
+ATOM    208 CA   MET B 208      98.527  87.951  87.311  1.00  0.00           O  
+ATOM    209 CA   MET B 209      98.497  87.743  87.479  1.00  0.00           O  
+ATOM    210 CA   MET B 210      98.571  87.531  87.336  1.00  0.00           O  
+ATOM    211 CA   MET B 211      98.343  87.389  87.337  1.00  0.00           O  
+ATOM    212 CA   MET B 212      98.132  87.314  87.484  1.00  0.00           O  
+ATOM    213 CA   MET B 213      97.944  87.494  87.551  1.00  0.00           O  
+ATOM    214 CA   MET B 214      97.942  87.428  87.560  1.00  0.00           O  
+ATOM    215 CA   MET B 215      97.825  87.599  87.731  1.00  0.00           O  
+ATOM    216 CA   MET B 216      97.822  87.867  87.744  1.00  0.00           O  
+ATOM    217 CA   MET B 217      97.910  87.619  87.795  1.00  0.00           O  
+ATOM    218 CA   MET B 218      98.080  87.686  87.892  1.00  0.00           O  
+ATOM    219 CA   MET B 219      98.309  87.755  87.770  1.00  0.00           O  
+ATOM    220 CA   MET B 220      98.341  87.984  87.906  1.00  0.00           O  
+ATOM    221 CA   MET B 221      98.241  87.735  87.913  1.00  0.00           O  
+ATOM    222 CA   MET B 222      98.335  87.733  87.762  1.00  0.00           O  
+ATOM    223 CA   MET B 223      98.586  87.642  87.781  1.00  0.00           O  
+ATOM    224 CA   MET B 224      98.839  87.577  87.843  1.00  0.00           O  
+ATOM    225 CA   MET B 225      98.922  87.746  88.034  1.00  0.00           O  
+ATOM    226 CA   MET B 226      98.894  87.939  88.219  1.00  0.00           O  
+ATOM    227 CA   MET B 227      99.127  88.019  88.111  1.00  0.00           O  
+ATOM    228 CA   MET B 228      98.866  88.059  88.159  1.00  0.00           O  
+ATOM    229 CA   MET B 229      99.002  88.290  88.149  1.00  0.00           O  
+ATOM    230 CA   MET B 230      99.005  88.447  87.931  1.00  0.00           O  
+ATOM    231 CA   MET B 231      99.087  88.636  87.758  1.00  0.00           O  
+ATOM    232 CA   MET B 232      99.262  88.720  87.573  1.00  0.00           O  
+ATOM    233 CA   MET B 233      99.519  88.644  87.570  1.00  0.00           O  
+ATOM    234 CA   MET B 234      99.730  88.486  87.621  1.00  0.00           O  
+ATOM    235 CA   MET B 235      99.948  88.613  87.713  1.00  0.00           O  
+ATOM    236 CA   MET B 236     100.000  88.530  87.963  1.00  0.00           O  
+ATOM    237 CA   MET B 237      99.787  88.693  87.974  1.00  0.00           O  
+ATOM    238 CA   MET B 238      99.563  88.553  88.023  1.00  0.00           O  
+ATOM    239 CA   MET B 239      99.515  88.523  88.285  1.00  0.00           O  
+ATOM    240 CA   MET B 240      99.483  88.788  88.252  1.00  0.00           O  
+ATOM    241 CA   MET B 241      99.244  88.666  88.240  1.00  0.00           O  
+ATOM    242 CA   MET B 242      98.989  88.584  88.220  1.00  0.00           O  
+ATOM    243 CA   MET B 243      99.161  88.778  88.288  1.00  0.00           O  
+ATOM    244 CA   MET B 244      99.142  88.611  88.157  1.00  0.00           O  
+CONECT    1    2
+CONECT    2    3
+CONECT    3    4
+CONECT    4    5
+CONECT    5    6
+CONECT    6    7
+CONECT    7    8
+CONECT    8    9
+CONECT    9   10
+CONECT   10   11
+CONECT   11   12
+CONECT   12   13
+CONECT   13   14
+CONECT   14   15
+CONECT   15   16
+CONECT   16   17
+CONECT   17   18
+CONECT   18   19
+CONECT   19   20
+CONECT   20   21
+CONECT   21   22
+CONECT   22   23
+CONECT   23   24
+CONECT   24   25
+CONECT   25   26
+CONECT   26   27
+CONECT   27   28
+CONECT   28   29
+CONECT   29   30
+CONECT   30   31
+CONECT   31   32
+CONECT   32   33
+CONECT   33   34
+CONECT   34   35
+CONECT   35   36
+CONECT   36   37
+CONECT   37   38
+CONECT   38   39
+CONECT   39   40
+CONECT   40   41
+CONECT   41   42
+CONECT   42   43
+CONECT   43   44
+CONECT   44   45
+CONECT   45   46
+CONECT   46   47
+CONECT   47   48
+CONECT   48   49
+CONECT   49   50
+CONECT   50   51
+CONECT   51   52
+CONECT   52   53
+CONECT   53   54
+CONECT   54   55
+CONECT   55   56
+CONECT   56   57
+CONECT   57   58
+CONECT   58   59
+CONECT   59   60
+CONECT   60   61
+CONECT   61   62
+CONECT   62   63
+CONECT   63   64
+CONECT   64   65
+CONECT   65   66
+CONECT   66   67
+CONECT   67   68
+CONECT   68   69
+CONECT   69   70
+CONECT   70   71
+CONECT   71   72
+CONECT   72   73
+CONECT   73   74
+CONECT   74   75
+CONECT   75   76
+CONECT   76   77
+CONECT   77   78
+CONECT   78   79
+CONECT   79   80
+CONECT   80   81
+CONECT   81   82
+CONECT   82   83
+CONECT   83   84
+CONECT   84   85
+CONECT   85   86
+CONECT   86   87
+CONECT   87   88
+CONECT   88   89
+CONECT   89   90
+CONECT   90   91
+CONECT   91   92
+CONECT   92   93
+CONECT   93   94
+CONECT   94   95
+CONECT   95   96
+CONECT   96   97
+CONECT   97   98
+CONECT   98   99
+CONECT   99  100
+CONECT  100  101
+CONECT  101  102
+CONECT  102  103
+CONECT  103  104
+CONECT  104  105
+CONECT  105  106
+CONECT  106  107
+CONECT  107  108
+CONECT  108  109
+CONECT  109  110
+CONECT  110  111
+CONECT  111  112
+CONECT  112  113
+CONECT  113  114
+CONECT  114  115
+CONECT  115  116
+CONECT  116  117
+CONECT  117  118
+CONECT  118  119
+CONECT  119  120
+CONECT  120  121
+CONECT  121  122
+CONECT  122  123
+CONECT  123  124
+CONECT  124  125
+CONECT  125  126
+CONECT  126  127
+CONECT  127  128
+CONECT  128  129
+CONECT  129  130
+CONECT  130  131
+CONECT  131  132
+CONECT  132  133
+CONECT  133  134
+CONECT  134  135
+CONECT  135  136
+CONECT  136  137
+CONECT  137  138
+CONECT  138  139
+CONECT  139  140
+CONECT  140  141
+CONECT  141  142
+CONECT  142  143
+CONECT  143  144
+CONECT  144  145
+CONECT  145  146
+CONECT  146  147
+CONECT  147  148
+CONECT  148  149
+CONECT  149  150
+CONECT  150  151
+CONECT  151  152
+CONECT  152  153
+CONECT  153  154
+CONECT  154  155
+CONECT  155  156
+CONECT  156  157
+CONECT  157  158
+CONECT  158  159
+CONECT  159  160
+CONECT  160  161
+CONECT  161  162
+CONECT  162  163
+CONECT  163  164
+CONECT  164  165
+CONECT  165  166
+CONECT  166  167
+CONECT  167  168
+CONECT  168  169
+CONECT  169  170
+CONECT  170  171
+CONECT  171  172
+CONECT  172  173
+CONECT  173  174
+CONECT  174  175
+CONECT  175  176
+CONECT  176  177
+CONECT  177  178
+CONECT  178  179
+CONECT  179  180
+CONECT  180  181
+CONECT  181  182
+CONECT  182  183
+CONECT  183  184
+CONECT  184  185
+CONECT  185  186
+CONECT  186  187
+CONECT  187  188
+CONECT  188  189
+CONECT  189  190
+CONECT  190  191
+CONECT  191  192
+CONECT  192  193
+CONECT  193  194
+CONECT  194  195
+CONECT  195  196
+CONECT  196  197
+CONECT  197  198
+CONECT  198  199
+CONECT  199  200
+CONECT  200  201
+CONECT  201  202
+CONECT  202  203
+CONECT  203  204
+CONECT  204  205
+CONECT  205  206
+CONECT  206  207
+CONECT  207  208
+CONECT  208  209
+CONECT  209  210
+CONECT  210  211
+CONECT  211  212
+CONECT  212  213
+CONECT  213  214
+CONECT  214  215
+CONECT  215  216
+CONECT  216  217
+CONECT  217  218
+CONECT  218  219
+CONECT  219  220
+CONECT  220  221
+CONECT  221  222
+CONECT  222  223
+CONECT  223  224
+CONECT  224  225
+CONECT  225  226
+CONECT  226  227
+CONECT  227  228
+CONECT  228  229
+CONECT  229  230
+CONECT  230  231
+CONECT  231  232
+CONECT  232  233
+CONECT  233  234
+CONECT  234  235
+CONECT  235  236
+CONECT  236  237
+CONECT  237  238
+CONECT  238  239
+CONECT  239  240
+CONECT  240  241
+CONECT  241  242
+CONECT  242  243
+CONECT  243  244
+END

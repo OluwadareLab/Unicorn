@@ -1,0 +1,2 @@
+# CONVERT_FACTOR	Structure Number	Spearman Correlation
+0.600000 1.000000 0.568067

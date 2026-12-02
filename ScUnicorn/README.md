@@ -1,14 +1,14 @@
 ## 1. Important Notice
 
-Due to GitHub’s file size limitations, the `train.npz`, `valid.npz`, and `test.npz` files could not be uploaded to the repository.  
-You can **download them from Zenodo** using the following link:
+Due to GitHub's file size limitations, the `train.npz`, `valid.npz`, and `test.npz` files could not be uploaded to the repository.  
+You can **download them from the anonymized data link** provided with this submission:
 
-[Download ScUnicorn Dataset](https://zenodo.org/uploads/15079331?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6ImRkYzI5MmQwLTdmYWQtNGIwNi04YWIzLWU4ZmViYzMxNmNlOSIsImRhdGEiOnt9LCJyYW5kb20iOiJlMmI0NmNhYjliNWY5ZjA2N2I5ZThkN2EwMDgzODk3ZCJ9.Ql-dXIRmoFgjZXe4Psw3G-mv_uAmM8bqLrfKhNC92PdoLPgCKEIKaRob73gZrYcNV7hW9Bc3XF_pk6ml8fL22A)
+[Download ScUnicorn Dataset](<ANONYMIZED_DATA_URL>)
 
 You can also download the dataset using `wget`:
 
 ```bash
-wget https://zenodo.org/uploads/15079331?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6ImRkYzI5MmQwLTdmYWQtNGIwNi04YWIzLWU4ZmViYzMxNmNlOSIsImRhdGEiOnt9LCJyYW5kb20iOiJlMmI0NmNhYjliNWY5ZjA2N2I5ZThkN2EwMDgzODk3ZCJ9.Ql-dXIRmoFgjZXe4Psw3G-mv_uAmM8bqLrfKhNC92PdoLPgCKEIKaRob73gZrYcNV7hW9Bc3XF_pk6ml8fL22A
+wget <ANONYMIZED_DATA_URL>
 ```
 
 ### 1.0 Navigate to the ScUnicorn Directory
@@ -124,6 +124,13 @@ run:
 python3 generate_hr.py --model_path ../checkpoint/scunicorn_model.pytorch --data_path ../data/mouse_test_data/chr3_100kb.txt --output_image_path ../output/output.png --output_hic_path ../output/output.txt
 ```
 
+Multimodal Version:
+
+```bash
+python3 generate_multimodal_hr.py --model_path ../checkpoint/scunicorn_model.pytorch --data_path ../data/mouse_test_data/chr3_100kb.txt --output_image_path ../output/output.png --output_hic_path ../output/output.txt
+```
+
+
 This command will:
 - Load the trained model from `checkpoint/scunicorn_model.pytorch`
 - Use the input Hi-C file `data/mouse_test_data/chr3_100kb.txt`
@@ -133,3 +140,63 @@ This command will:
 ## 6. Next Steps
 
 The `output/output.txt` file generated from the **Generating HR Maps** step can be used in the next stage of **3D Unicorn** for **3D reconstruction**.
+
+
+
+
+
+<!--
+
+To run multimodal: SCUnicorn > Cd > scripts
+
+MacOS
+
+python3 generate_multimodal_hr.py \
+--model_path ../checkpoint/scunicorn_model.pytorch \
+--data_path ../data/mouse_test_data/chr3_100kb.txt \
+--atac_data_path ../data/mouse_test_data/GSE160472_ATAC_Seq.txt \
+--chip_data_path ../data/mouse_test_data/GSE269897_CHIP_Seq.txt \
+--rna_data_path ../data/mouse_test_data/GSE287905_RNA_Seq.txt \
+--output_image_path ../output/output.png \
+--output_hic_path ../output/output.txt
+
+Windows OS
+
+python3 generate_multimodal_hr.py `
+--model_path ../checkpoint/scunicorn_model.pytorch `
+--data_path ../data/mouse_test_data/chr3_100kb.txt `
+--atac_data_path ../data/mouse_test_data/GSE160472_ATAC_Seq.txt `
+--chip_data_path ../data/mouse_test_data/GSE269897_CHIP_Seq.txt `
+--rna_data_path ../data/mouse_test_data/GSE287905_RNA_Seq.txt `
+--output_image_path ../output/output.png `
+--output_hic_path ../output/output.txt
+
+
+
+To run docker
+docker run --rm -it --name scunicorn -v ${PWD}:${PWD} unicorn
+
+To run 3D unicorn
+
+python3 main_multimodal.py --parameters ../examples/parameters.txt
+
+
+To run Metrics 
+
+
+python3 metrics.py, python3 metrics_multimodal.py
+
+
+To run genomeDisco
+
+genomedisco preprocess --metadata_samples ./ScUnicorn/data/mouse_test_data/chr3_100kb.txt --bins examples/Bins.w50000.bed.gz --outdir ./Research/output/output--parameters_file ./3DUnicorn/examples/parameters.txt
+
+
+
+
+TODO : 
+
+Calculate PSNR, SSIM, Genome Disco, MRE
+-->
+
+
